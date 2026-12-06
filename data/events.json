@@ -1,1 +1,72 @@
-[]
+[
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-office/applies_if",
+  "old": null,
+  "new": "import_charges_due",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-office/from",
+  "old": null,
+  "new": null,
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-office/tiers",
+  "old": null,
+  "new": "6.05 up to 25 / 9.24 up to 50 / 13.52 up to 100 / 16.76 up to 150 / 0",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-office/to",
+  "old": null,
+  "new": null,
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-office/vat",
+  "old": null,
+  "new": "included",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-online/applies_if",
+  "old": null,
+  "new": "import_charges_due",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-online/from",
+  "old": null,
+  "new": null,
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-online/tiers",
+  "old": null,
+  "new": "2.99 up to 150 / 0",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-online/to",
+  "old": null,
+  "new": null,
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "carrier:correos-online/vat",
+  "old": null,
+  "new": "included",
+  "kind": "added"
+ }
+]
